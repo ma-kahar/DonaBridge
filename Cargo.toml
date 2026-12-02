@@ -38,7 +38,7 @@ keyring = { version = "3", features = ["windows-native"] }
 argon2 = "0.5"
 
 # Encrypted backups
-aes-gcm = "0.10"
+aes-gcm = "0.11"
 
 # MCP
 rmcp = { version = "0.1", features = ["server", "transport-sse", "transport-io", "macros"] }
